@@ -1,12 +1,3 @@
-# Short History
-* https://home.cern/science/computing/birth-web/short-history-web
-* https://archive.org/details/magazine_rack
-* A short history of webdesign, Jen Simmons: https://talks.jensimmons.com/h0XWcf#sUQIBl4
-
-# Frameworks and Patterns
-* CSS Frameworks: https://github.com/troxler/awesome-css-frameworks?tab=readme-ov-file
-* https://tailwindui.com/components?ref=sidebar
-
 # Intro HTML und CSS 
 
 ## Visual Studio Code installieren
@@ -126,7 +117,7 @@ Selektoren können tags sein, wie oben `h1`oder `p`. Die Auswahl betrifft alle E
 Einem HTML-Tag kann immer auch eine Klasse zugewiesen werden. Die Klasse wird in der HTML-Datei im Tag über ein das Attribut «class» definiert. Im CSS-Selektor wird die Klasse über einen Punkt, gefolgt vom Klassenname, ausgewählt. Den Klassennamen könnt ihr frei setzen, er darf jedoch nicht mit Zahlen beginnen, keine Leerschläge enthalten und keine Sonderzeichen. Gross- und Kleinschreibung werden unterschieden. Klassen können mehrfach vergeben werden.
 
 ```css
-.meinespezielleklasse { 
+.blue { 
     color:blue;
  }
 ```
@@ -202,6 +193,7 @@ Google Chrome oder Firefox<br/>
 ├── kickweb
 │   ├── tag1
 │   │   ├── uebung1.html
+│   │   │    
 
 ```
 Ordnerstruktur anlegen, uebung1.html erstellen. 

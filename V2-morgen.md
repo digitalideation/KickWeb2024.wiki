@@ -1,3 +1,5 @@
+
+
 # Layout
 ## Document Flow
 Der Document Flow ist die Anordnung der Seitenelemente, wie sie durch die Positionierungsanweisungen und die Reihenfolge der HTML-Anweisungen definiert ist, d. h. wie die verschiedenen Elemente den Platz einnehmen und sich umeinander anordnen. Ohne CSS Anweisungen orientiert sich der Document Flow an der Textausrichtung (Westeuropäisch von links nach rechts und oben nach unten). 
@@ -67,7 +69,6 @@ https://www.w3schools.com/css/tryit.asp?filename=trycss_boxmodel <br/>
 @Todo: Versuche einmal, einem Inline-Level Element eine `width`, `margin`, `padding` zu geben. Was beobachtest du?
 
 *** 
-
 ## Möglichkeiten den Document Flow zu ändern 
 
 Wir schauen heute an:
