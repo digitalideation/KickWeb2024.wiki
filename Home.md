@@ -57,8 +57,11 @@ Mozilla
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-morgen">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-nachmittag">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
 
-Aufgabe auf 28.2.: Auswahl eines Magazins und eine erste Seite (mit Bildern, Titel, Text) auswählen und so genau wie möglich aufbauen.
-Spaltenlayout etc. wird noch nicht klappen, aber Schriften, Farben, Ausrichtungen übernehmen.
+Aufgabe auf 26.2.: 
+
+Plakat auswählen, Notizen zu gestalterischen Themen und Skizzen zu eigener Weiterentwicklung machen. Schriften herausfinden (Alternativschrifen?), eine Testseite machen, alle verwendeten Schriften einbinden und mit Muster darstellen. 
+Farben und weitere Elemente ebenfalls als Muster darstellen. 
+Upload der Testseite auf Github in deinen Ordner. 
 
 ## Tag2
 
