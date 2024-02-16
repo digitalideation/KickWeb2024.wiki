@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #CAD432;
+        }
+        @font-face {
+            font-family: "DIN-Cnd";
+            src: url("assets/d-din/D-DINCondensed-Bold.otf");
+        }
+
+        @font-face {
+            font-family: "NotCourierBold";
+            src: url("assets/notcourier-sans/NotCourierSans-Bold.otf");
+        }
+
+        @font-face {
+            font-family: "NotCourierLight";
+            font-weight:100;
+            src: url("assets/notcourier-sans/NotCourierSans.otf");
+        }
+
+        h2{
+            font-family: "DIN-Cnd";
+            font-size:5rem;
+            color:#CAD432;
+            text-align: center;
+            border-bottom: 3px solid #CAD432;
+            font-weight:normal;
+            margin:0;
+
+        }
+
+        h3{
+            font-family: "NotCourierBold";
+            font-size:2.25rem;
+            letter-spacing:-0.1rem;
+            margin:0;
+        }
+
+        h4{
+            font-family: "NotCourierLight";
+            text-transform: uppercase;
+            font-size:1.375rem;
+            letter-spacing:-0.1rem;
+            margin:0;
+        }
+
+        .agenda{
+            display:flex;
+            margin-top:200px;
+        }
+        
+        article{
+            background-color: white;
+            width:300px;
+            padding:20px;
+            margin:10px;
+        }
+
+        .link{
+            margin-top:200px;
+            margin-bottom:10px;
+        }
+        a{
+            text-decoration: none;
+            font-size:1.25rem;
+            color:black;
+        }
+
+        nav{
+    position:fixed;
+    top:0px;
+    width:100%;
+    z-index:500;
+    background-color: rgba(255,255,255,1)
+}
+nav ul{
+    display:flex;
+}
+nav li{
+    font-family: "NotCourierLight";
+    font-size: 2rem;
+    padding:2rem;
+    letter-spacing: -0.2rem;;
+    list-style-type: none;
+}
+
+nav li a{
+    color:black;
+    text-decoration: none;
+    font-size: 2rem;
+    
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="agenda.html">Card Layout Agenda</a></li>
+            <li><a href="beitrag.html">Beitrag Coding Pictures</a></li>
+            <li><a href="resources.html">Ressourcen</a></li>
+        </ul>
+    </nav>
+    <div class="agenda">
+        <article>
+            <h2>
+                19-21 <br/>
+                MAY
+            </h2>
+    
+            <h3>
+                Flourish 2011
+            </h3>
+            <h4>
+                Chicago
+            </h4>
+    
+            <div class="link"><a href="http://flourishconf.com/2011">http://flourishconf.com/2011</a></div>
+            
+        </article>
+
+        <article>
+            <h2>
+                30 April <br/>
+                1 MAY
+            </h2>
+    
+            <h3>
+                Linux Fest
+Northwest
+            </h3>
+            <h4>
+                BELLINGHAM, WASHINGTON
+            </h4>
+    
+            <div class="link"><a href="http://linuxfestnorthwest.org">http://linuxfestnorthwest.org</a></div>
+            
+        </article>
+       
+    </div>
+    
+    
+    
+</body>
+</html>

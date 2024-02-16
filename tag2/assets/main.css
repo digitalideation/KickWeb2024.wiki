@@ -1,0 +1,54 @@
+@font-face {
+    font-family: "DIN-Cnd";
+    src: url("../../tag1/assets/d-din/D-DINCondensed-Bold.otf");
+}
+
+@font-face {
+    font-family: "NotCourierBold";
+    src: url("../../tag1/assets/notcourier-sans/NotCourierSans-Bold.otf");
+}
+
+@font-face {
+    font-family: "NotCourierLight";
+    font-weight:100;
+    src: url("../../tag1/assets/notcourier-sans/NotCourierSans.otf");
+}
+
+
+.text{
+    position: absolute;
+    bottom:50px;
+    left:200px;
+}
+
+.text div{
+    text-transform: uppercase;
+    color:white;
+    font-family: "DIN-Cnd";
+    font-size:4rem;
+    border-top: 4px solid #e3a8a2;
+}
+
+nav{
+    position:fixed;
+    top:0px;
+    width:100%;
+    z-index:500;
+    background-color: rgba(255,255,255,1)
+}
+nav ul{
+    display:flex;
+}
+nav li{
+    font-family: "NotCourierLight";
+    padding:2rem;
+    letter-spacing: -0.2rem;;
+    list-style-type: none;
+}
+
+nav li a{
+    color:black;
+    text-decoration: none;
+    font-size: 2rem;
+    
+}
