@@ -6,16 +6,15 @@
 Die Studierenden haben sich Grundkenntnisse über aktuelle Technologien für statische und bewegte Bildschirm-Typografie und -Layout angeeignet. Sie haben die technischen Grundlagen für den Aufbau einer zeitgemässen Website gelernt und sind mit webspezifischen flexiblen Rastern vertraut. 
 
 ## Modulprojekt
-Transformiere, entwickle und baue über 3 Sprints aus einem Typo Plakat des 20. JHs eine responsive, interaktive Webversion. Im Laufe des Prozesses können sich die visuellen Elemente des Ausgangsmaterials verändern, du kannst redigieren, Ideen herausarbeiten und andere verwerfen. Wir werden im Laufe des Moduls immer wieder Übungen machen, die Eigenschaften des Mediums auf konzeptionelle, künstlerische Art thematisieren. Überlege, welche Aspekte davon du in dein Projekt integrieren willst. Benutze den Screen als Bühne/Plattform, mit der die User interagieren können. Dabei stehen Erlebnis, Überraschung, Interaktion im Zentrum. Reflektiere deine Entscheidungen immer wieder auf konzeptioneller Ebene. 
+Transformiere, entwickle und baue über 2 Sprints aus einem Typo Plakat des 20. JHs eine responsive, interaktive Webversion. Im Laufe des Prozesses können sich die visuellen Elemente des Ausgangsmaterials verändern, du kannst redigieren, Ideen herausarbeiten und andere verwerfen. Wir werden im Laufe des Moduls immer wieder Übungen machen, die Eigenschaften des Mediums auf konzeptionelle, künstlerische Art thematisieren. Überlege, welche Aspekte davon du in dein Projekt integrieren willst. Benutze den Screen als Bühne/Plattform, mit der die User interagieren können. Dabei stehen Erlebnis, Überraschung, Interaktion im Zentrum. Reflektiere deine Entscheidungen immer wieder auf konzeptioneller Ebene. 
 <br/>
 Du kannst von deinem Poster aus dem Modul VisDes ausgehen oder von rasterbasierten Typoplakaten aus dem 20. JH. Eine Auswahl von möglichem Material findest du hier:
 https://www.dropbox.com/scl/fo/sb3uw9q7ottuqat71wr2r/h?rlkey=16z07mo5lz6ybsbw23mbhhti0&dl=0 <br/>
 
 
 ## Abgaben 
-* Sprint 1 statisch (Stile und Layout)
-* Sprint 2 responsive, fluide
-* Sprint 3 Integration von Animation/Interaktion
+* Sprint 1 (Stile und Layout) responsive, fluide
+* Sprint 2 Integration von Animation/Interaktion
 
 
 Sammle deine Experimente und verlinke sie als Dokumentation deines Lernprozesses: 
