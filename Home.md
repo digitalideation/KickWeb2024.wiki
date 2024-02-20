@@ -55,7 +55,7 @@ Mozilla
 ## Tag1
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-morgen">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-nachmittag">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
-* <a href="https://github.com/digitalideation/KickWeb2023/wiki/tag1/assets/Einfuehrung.pdf">Slides HTML & CSS Konzepte </a>
+* <a href="https://github.com/digitalideation/KickWeb2024/blob/main/slides/Einfuehrung.pdf">Slides HTML & CSS Konzepte </a>
 
 Aufgabe auf 26.2.: 
 
