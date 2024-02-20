@@ -58,9 +58,14 @@ Mozilla
 
 Aufgabe auf 26.2.: 
 
+Teil 1<br/>
 Plakat auswählen, Notizen zu gestalterischen Themen und Skizzen zu eigener Weiterentwicklung machen. Schriften herausfinden (Alternativschrifen?), eine Testseite machen, alle verwendeten Schriften einbinden und mit Muster darstellen. 
 Farben und weitere Elemente ebenfalls als Muster darstellen. 
-Upload der Testseite auf Github in deinen Ordner. 
+Upload Bild des ausgewählten Plakats und der Testseite auf Github in deinen Ordner. <br/><br/>
+
+Teil 2<br/>
+Repetition der Inhalte V1-morgen und V1-nachmittag (diejenigen, die wir nicht behandelt hatten sind freiwillig). <br/>
+
 
 ## Tag2
 
