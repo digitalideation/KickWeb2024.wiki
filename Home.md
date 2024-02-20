@@ -30,8 +30,8 @@ Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Kon
 
 
 ## Bewertung
-1. Qualität der Übungen und Sprint 1, 2 (Kriterium zählt doppelt, max. 20 Punkte). Punktezahl basiert auf Fortschritts-/Prozesskontrolle.<br/>
-2. Bewertung der Schlussabgabe Sprint 3 (Kriterium zählt doppelt, max. 20 Punkte). <br/>
+1. Qualität der Übungen und Sprint 1 (Kriterium zählt doppelt, max. 20 Punkte). Punktezahl basiert auf Fortschritts-/Prozesskontrolle.<br/>
+2. Bewertung der Schlussabgabe (Kriterium zählt doppelt, max. 20 Punkte). <br/>
 3. Qualität der Gestaltung und Experimentierfreudigkeit mit den technischen Mitteln (max. 10 Punkte). <br/>
 (Total max. 50 Punkte)
 
