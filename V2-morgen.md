@@ -97,7 +97,3 @@ Was passiert nun? Wie unterscheidet sich das Layoutverhalten von der Version vor
 *** 
 
 
-## Hands-On
-* Card Layout aus Magazin mit Flex bauen 
-* Seite mit Navigation bauen 
-* Look and Feel passend zum Magazin

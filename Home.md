@@ -53,8 +53,8 @@ Mozilla
 
 ## Unterlagen
 ## Tag1
-* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-morgen">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
-* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-nachmittag">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V1-morgen">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V1-nachmittag">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
 * <a href="https://github.com/digitalideation/KickWeb2024/blob/main/slides/Einfuehrung.pdf">Slides HTML & CSS Konzepte </a>
 
 Aufgabe auf 26.2.: 
@@ -69,8 +69,9 @@ Repetition der Inhalte V1-morgen und V1-nachmittag (diejenigen, die wir nicht be
 
 
 ## Tag2
-* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V2-morgen">Layout: Display Property, Document Flow, Box Model</a>
-* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V2-flexbox">Layout: Flexbox</a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V2-morgen">Layout: Display Property, Document Flow, Box Model</a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V2-flexbox">Layout: Flexbox</a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V2-nachmittag">Pfade, Adressierung, externe Ressourcen einbinden</a>
 
 Aufgabe auf 5.3.: <br/>
 * Repetition der Inhalte Tag2. Durcharbeiten von einer der Ressourcen zu Flexbox. 
