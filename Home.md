@@ -69,6 +69,13 @@ Repetition der Inhalte V1-morgen und V1-nachmittag (diejenigen, die wir nicht be
 
 
 ## Tag2
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V2-morgen">Layout: Display Property, Document Flow, Box Model</a>
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V2-flexbox">Layout: Flexbox</a>
+
+Aufgabe auf 5.3.: <br/>
+* Repetition der Inhalte Tag2. Durcharbeiten von einer der Ressourcen zu Flexbox. 
+* Aufbau Plakat (oder Auszug davon) mit Flexbox, Upload auf Github
+
 
 ## Tag 3
 
