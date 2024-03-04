@@ -1,71 +1,21 @@
-# Fluidität und flexible Raster 
-
-Format Print <br/>
-<img src="images/print.png" alt="Format Print" width="300"> <br/><br/>
-
-Formate Digital <br/>
-<img src="images/digital.png" alt="Format Digital" width="400"> <br/><br/>
-
-## Responsive Web Design
-Konzept von Ethan Marcotte, https://alistapart.com/article/responsive-web-design/ <br/>
-
-The control which designers know in the print medium, and often desire in the web medium, is simply a function of the limitation of the printed page. We should embrace the fact that the web doesn’t have the same constraints, and design for this flexibility. But first, we must 'accept the ebb and flow of things.' <br/>
-John Allsopp, “A Dao of Web Design”<br/>
-
-
-## Rastersysteme
-<img src="images/brockmann.png" alt="Josef Müller Brockmann" width="300"> 
-<img src="images/plakat.png" alt="Josef Müller Brockmann" width="275"><br/><br/>
-
-## Umgang mit Raster im Web, beobachten
-Erkennt ihr einen Raster (vertikal)?
-Wie verändert sich die Site, wenn man die Breite des Fensters verändert? Erkennt ihr Prinzipien?
-
-* https://grafik.co.nz/
-* https://tux.co/en/
-* https://conference.awwwards.com
-* https://www.traffic.productions/
-* https://www.manafalnakib.com/
-* https://hiltiartfoundation.li/
-* https://www.theater-basel.ch/de
-* https://labs.jensimmons.com/
-
-***
-
-## Web, eine Übersicht der Entwicklung
-Frühe Raster (~2010): 12 Spalten, fixe Breite auf 1024 Screen:
-* https://markboulton.co.uk/journal/five-simple-steps-to-designing-grid-systems-part-3/ 
-
-* https://960.gs/
-* https://960.gs/demo.html
-
-Fluide Raster (~2014): 12 Spalten, fluide Breite, Angaben der Breiten in Prozent! 
-* https://getbootstrap.com/docs/4.0/layout/grid/
-
-<img src="images/bootstrap.png" alt="Bootstrap Grid" width="500"> <br/>
-<br/>
-Flexbox (~2016) (Layoutangaben an den Browser) 
-* https://yoksel.github.io/flex-cheatsheet/
-
-<br/>
-Grid (~2016) (Erstmals tatsächlich ein Grid für Spalten und Zeilen) 
-
-* https://yoksel.github.io/grid-cheatsheet/
-
-*** 
-
-
-
-# Flexbox Einführung
-Grundsätzlich erlaubt euch Flexbox, Elemente in eine Richtung anzuordnen: Entweder in Zeilen oder in Spalten. Flexbox bietet euch viele Möglichkeiten flexibel (daher der Name) mit dem vorhandenen Platz umzugehen und einfach responsive Layouts zu bauen. 
+# Grid
+Im Unterschied zu Flexbox ist bei Grid die Alignierung über Zeilen und Spalten möglich – also in zwei Richtungen. 
+Durch die Platzierung im Grid ist es auch möglich, mit Weissraum im Raster zu arbeiten.  
 <br/><br/>
-<img src="images/flexboxdir.png" width="300"/><br/>
+<img src="images/grid.png" width="300"/><br/>
+Mit Grid sind auch Überlagerungen von Elementen möglich (mit Flexbox alleine nicht). 
+<br/><br/>
+<img src="images/grid-ueberlagerung.png" width="300"/><br/>
 
-Die Property `display:flex` wird für das Parent Element gesetzt. Die Flexbox Anweisungen bestimmen, wie sich die Kinder im Parent Container anordnen.
-
+# Einführung Grid 
+Wei bei Flexbox wird auch bei Grid die Property `display:grid` für das Parent Element gesetzt. Dann wird der Raster (Anzahl und Breite von Zeilen und Spalten) definiert. Im Chrome und im Firefox kann man sich den Grid anzeigen lassen. Die Spalten und Zeilen sind durchnummeriert, die Nummern beginnen bei 1.
 ```css
 .parentcontainer{
-    display:flex; 
+    display:grid; 
+    grid-template-columns: 1fr 1fr 1fr; /* 3 Spalten fr für fraction */
+    /*grid-template-columns: repeat(3, 1fr); Alternative Schreibweise für oben mit repeat*/
+    grid-template-rows: 1fr 1fr 1fr; /* 3 Zeilen */
+    
 }
 .child{
     border:1px dotted blue;
@@ -75,223 +25,167 @@ Die Property `display:flex` wird für das Parent Element gesetzt. Die Flexbox An
 ```
 ```html
 <div class="parentcontainer">
-    <div class="child">1</div>
+    <div class="child special">1</div>
     <div class="child">2</div>
     <div class="child">3</div>
     <div class="child">4</div>
-</div
+</div>
 ```
+<br/>
+<img src="images/grid-chrome.png" width="600"/><br/>
+Standardmässig werden die Kindelemente von links nach rechts und oben nach unten eingefüllt. 
+Die Kindelemente können aber auch explizit platziert werden. Diese Angaben gibt man beim Kind selber ein. Die Angaben `grid-column: 1 / 3;` und `grid-row: 1 / 3;` beziehen sich auf die Nummern der Spalten und Zeilen. Das Element soll den Grid von Spalte 1 bis 3 ausfüllen. <br/>
 
-## flex-direction und Achsen 
-Richtung des Layouts: standardmässig werden die Elemente in der Schreibrichtung (bei uns von links nach rechts) ausgelegt. Das ist die Hauptachse. `flex-direction:row` wäre die explizite Angabe dazu. Die Querachse ist dann von oben nach unten.
-
-Mit `flex-direction:column` (beim parentcontainer) ändert ihr die Hauptachse und die Elemente werden in einer Spalte von oben nach unten dargestellt. Die Querachse ist entsprechend von links nach rechts (in der westlichen Schreibrichtung).
-<br/><br/>
-<img src="images/flex-direction.png" width="300"/><br/>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox" target="_blank">Mozilla Referenz</a>
-
-### justify-content 
-Die Property `justify-content` definiert, wie der Browser den Platz zwischen und um Inhaltselemente entlang der Hauptachse eines Flex-Containers verteilt. Ein paar Varianten:
-```css
-.parentcontainer{
-    /* Positional alignment */
-    justify-content: center; /* Pack items around the center */
-    /* justify-content: start; /* Pack items from the start */
-    /* justify-content: end; /* Pack items from the end */
-    /* justify-content: space-between; /* Raum gleichmässig zwischen den Items verteilen. Das erste hat links keinen Raum, das letze hat rechts keinen */
-}
-```
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content" target="_blank">Mozilla Referenz</a>
-
-### align-items
-Die Property `align-items` definiert, wie der Browser die Inhaltselemente entlang der Querachse eines Flex-Containers verteilt. <br/>
-https://yoksel.github.io/flex-cheatsheet/#section-align-items-self <br/>
-Ein paar Varianten:
-```css
-.parentcontainer{
-    /* Positional alignment */
-    align-items: center; /* Pack items around the center */
-    /*align-items: start; /* Pack items from the start */
-    /*align-items: end; /* Pack items from the end */
-}
-```
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS/align-items" target="_blank">Mozilla Referenz</a>
-<br/><br/>
-
-Beides kombiniert, die Einmittung entlang der Hauptachse und Querachse, erlaubt, ein Element horizontal und vertikal zu zentrieren. Damit ein Element im Viewport vertikal zentriert wird, muss dem Parent eine Höhe zugewiesen werden. Sonst ist das Parent einfach so gross wie das Kind Element und die Zentrierung ist nicht sichtbar.
 
 ```css
 .parentcontainer{
-    align-items: center; 
-    justify-content: center;
-    height:100vh;
+    display:grid; 
+    grid-template-columns: 200px 1fr 1fr; 
+    grid-template-rows: 200px 1fr 1fr; /* 3 Zeilen */
 }
 ```
-## flex-wrap
-Standardmässig werden die Items nicht umbrochen. Mit `flex-wrap:wrap` bestimmst du, dass es einen Umbruch gibt, wenn der parentcontainter in der Hautachse gefüllt ist:
 
 ```css
-.parentcontainer{
-    /* wrap? */
-    flex-wrap:          nowrap (default)
-                        /* wrap */
-                        /* wrap-reverse */
-}
+.special {
+            grid-column: 1 / 3;
+            grid-row: 1 / 3;
+            /* grid-area: 1 / 3 / 1 / 3; Kurzschreibweise Area row-start/col-start/row-end/col-end*/
+            background-color:rgba(0,0,255,0.3)
+        }
 ```
-## flex-basis 
-Die CSS-Eigenschaft flex-basis legt fest, wie gross die Hauptgrösse eines Flex-Elements ist. Du kannst dir flex-basis in Analogie zu width vorstellen – es legt die Breite fest. Im Unterschied zu width kann flex-basis aber erweitert werden, mit einem Wachstums- und Schrumpfaktor. Damit legst du fest, wie sich das Element verhalten soll, falls mehr oder weniger Platz als die Basis vorhanden ist (eben flexibel :-))
-
-## flex-grow
-Die CSS-Eigenschaft flex-grow legt den Flex-Wachstumsfaktor für die Hauptgröße eines Flex-Elements fest. <br/>
-https://yoksel.github.io/flex-cheatsheet/#section-flex-grow
-
-```css
-.child:fist-of-type{
-    flex-grow:2;
-    background-color:pink;
-}
-```
-Im Überblick:
-
-```css
-.container{
-    display: flex;
-    /* horizontal alignment */
-    justify-content:    flex-start (default)
-                        /*flex-end
-                        center
-                        space-between
-                        space-around
-                        space-evenly */
-
-    /* vertical alignment */
-    align-items:        stretch (default)
-                        /* flex-start */
-                        /* flex-end */
-                        /* center */
-                        /* baseline */
-
-    /* direction of items */
-    flex-direction:     row (default)
-                        /* row-reverse */
-                        /* column */
-                        /* column-reverse */
-
-}
-```
-```css
-.child{
-    /* override align-items */
-    align-self:         stretch
-                        /* flex-start */
-                        /* flex-end */
-                        /* center */
-                        /* baseline   */
-
-    /* how much should the div grow? */
-    flex-grow:               number
-}
-```
-
-
-## Tutorial Plakate bauen - Flexbox
-<img src="images/jugend-flex.jpeg" width="300"/><br/>
-Erstelle einen Folder tag5 und lege eine Datei `ueb-1-plakat-flex.html` an. Lege einen Folder `css` an im Folder tag5 und erstelle dort ein File `style.css`. Im `head` des html Files bindest du die externe css Datei so ein: `<link rel="stylesheet" href="css/style.css">`.
-
-Im style.css kannst du die Farben als CSS Custom Properties definieren: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties
-```css
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap');
-
-:root {
-  /* CSS Angaben über Custom Properties definieren, -> zentraler Ort, um Werte zu ändern */
-  --white: #fff;
-  --background: #e4007b;
-  --dark: #6d0039;
-  --bright: #c10069;
-  --medium: #a00058;
-}
-```
-Für die erste Reihe der Punkte im HTML. Der `section` Tag im HTML ist ein sogenannter semantischer Tag. Das heisst, er hat eine Bedeutung. Seine Bedeutung ist, dass der Content, den er beinhaltet, inhaltlich zusammengehört, nicht nur vom Layout her zusammengefasst wird. 
-Um die verschiedenen `section` in einem Dokument zu unterscheiden, könnt ihr je eine Klasse vergeben, hier `dotrow`.
-```html
-<section class="dotrow">
-        <div class="dot"></div>
-        <div class="dot"></div>
-        <div class="dot"></div>
-        <div class="dot"></div>
- </section>
-```
-Wenn ihr die section mit der Klasse `.dotrow` ansprechen wollt, so schreibt ihr `section.dotrow` ohne Leerschlag zwischen Tag und Klasse. Ihr weist dieser Section die display Property mit dem Wert `flex` zu. Um den Raum rund um die Punkte herum zu verteilen verwendet ihr `justify-content: space-around;`. Für die Hintergrundfarbe die CSS Custom Property, hier gibt es die Schreibweise mit `var()` und dem Namen, den ihr definiert habt. 
-Den Punkten geben wir einen `border-radius`, und eine Basis Breite
-
-
-```css
-/*---- Reihen der farbigen Punkte  ----*/
-
-section.dotrow {
-    display: flex;
-    justify-content: space-around;
-    background-color: var(--background);
-}
-
-.dot {
-    border-radius: 50%;
-    flex-basis: 150px;
-    height: 150px;
-    background-color: var(--white);
-}
-
-.dot:nth-of-type(1) {
-    /*to do farbe ergänzen */ 
-}
-
-.dot:nth-of-type(3) {
-     /*to do farbe ergänzen */ 
-}
-
-```
-
-Section 2, Infotexte, HTML:
-
-```html
- <section class="infotext">
-        <div class="info">80s</div>
-        <div class="info">90s</div>
-        <div class="info">house</div>
-        <div class="info">electro</div>
-        <div class="info">rock</div>
-        <div class="info">pop</div>
-        <div class="info">hip hop</div>
-
-</section>
-```
-Damit die Texte nebeneinander, aber in der Mitte gelayoutet liegen, wird der `section.infotext` wieder `display: flex;` zugewiesen. `justify-content: center;` verteilt die Elemente von der Mitte her. 
-
-```css
-/*------- section infotexte -------*/
-
-section.infotext {
-    display: flex;
-    justify-content: center;
-}
-
-.info {
-    padding: 1rem;
-    font-family: 'Roboto', sans-serif;
-    font-size: 1.5rem;
-}
-
-
-```
-
-
-Flexbox Playground: https://codepen.io/enxaneta/full/adLPwv/ 
-https://css-tricks.com/understanding-flex-grow-flex-shrink-and-flex-basis/
+<br/>
+<img src="images/grid-chrome2.png" width="600"/><br/>
 
 *** 
-Übungen zu zweit, Task 1-3: https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox_skills<br/><br/>
 
-<br/><br/>
-Extended: https://flexboxfroggy.com/#de <br/><br/>
+### Fraction Unit fr
+Grideinteilungen können mit jeder beliebigen Längeneinheit definiert werden. Grid führt auch eine zusätzliche Längeneinheit ein, um die Erstellung flexibler Einteilungen zu erleichtern. Die neue Längeneinheit `fr` (fraction) nimmt den verfügbaren Platz nach Abzug aller fixer Angaben und teilt ihn gemäss dem Anteil an der Summe der `fr` auf. Im ersten Beispiel oben ist das ein Drittel des verfügbaren Platzes pro Einheit -> es sind drei `fr` insgesamt und kein fixes Mass. <br/>
+
+Im zweiten Beispiel wird `fr` mit fixem Mass kombiniert: vom verfügbaren Platz gehen fix 200px an die erste Spalte (bzw. Zeile). Vom restlichen Platz bekommen die zweite und dritte je die Hälfte. Ein Use Case dazu könnte ein Logo sein, dem man im Grid eine fixe Spaltenbreite zuweist. Die restlichen Spalten wären flexibel. <br/>
+Ausgezeichnetes Grid Cheatsheet: https://yoksel.github.io/grid-cheatsheet/
+
+## Layout Areas definieren 
+<img src="images/grid-areas.png" width="600"/><br/>
+
+
+```css
+ .parent {
+            display: grid;
+            grid-template-areas:
+                "head head head"
+                "aside main main"
+                "aside foot foot";
+        }
+
+```
+Über die property `grid-template-areas`kann man Layoutbereiche festlegen und benennen. Im obigen Beispiel ein Raster von 3*3 Feldern. Im CSS wird Zeile für Zeile aufgeführt, jeder Begriff steht für eine Spalte. Soll eine Feld leer bleiben, so setzt man einen Punkt. Im Bsp. unten ist das erste Feld der mittleren Zeile leer.
+```css
+ .parent {
+            display: grid;
+            grid-template-areas:
+                "head head head"
+                ". main main"
+                "foot foot foot";
+        }
+
+```
+Dann kann einer Klasse ein Bereich zugewiesen werden.
+
+```css
+.header {
+            grid-area: head;
+        }
+
+.aside {
+            grid-area: aside;
+        }
+
+.main {
+            grid-area: main;
+        }
+
+.footer {
+            grid-area: foot;
+        }
+```
+***
+# Übungen 
+Praxis: Mache die vier Übungen auf Mozilla. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grid_skills 
+Zum Nachlesen kannst du diese Seite und das Cheatsheet benutzen. 
+
+* https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids <br/>
+* https://yoksel.github.io/grid-cheatsheet/
+
+Analog zu flexboxfroggy gibt es CSS Grid Garden:
+<br/>
+https://cssgridgarden.com/#de <br/>
+
+# Tutorial Plakat bauen
+In diesem Tutorial baut ihr das untenstehende Typoplakat von Josef Müller Brockmann mit der Überlagerung der beiden Wörter in CSS Grid auf.<br/>
+<img src="images/typo-grid-vorlage.png" width="400"/><br/>
+
+Grid erstellen, wir nehmen die Einheit `vw`, um die Grösse der Einteilungen abhängig vom Viewport zu machen. Für die Zeilen nehmen wir ebenfalls `vw`, damit sich der Raster flexibel in Bezug auf eine Grösse verhaltet. So können wir sicherstellen, dass die Proportionen der Grideinheiten konsistent bleiben, wenn sich die Fenstergrösse ändert. Die Vermassung der Vorlage ergab ein Verhältnis von Breite zu Höhe von 1.3, das ergibt 14:1.3 -> gerundet 10.75 <br/>
+Um die Helvetica zu ersetzen, nehmen wir die Roboto. Die Fontgrösse machen wir hier ebenfalls abhängig vom Viewport (nicht zu empfehlen für Laufschrift). Für die Grösse ergibt das Pröbeln `32vw`. 
+
+```css
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap');
+body{
+    background-color:black;
+}
+.brockmanngrid{
+    display:grid;
+    grid-template-columns: repeat(7,14vw); /* https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns*/
+    grid-template-rows: repeat(7,10.75vw);
+}
+.der {
+    grid-column: 1 / 5;
+    grid-row: 3 / 6;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 32vw;
+    color: #62a792;
+    }
+        
+    .film {
+        grid-column: 3 / 8;
+        grid-row: 3 / 6;
+        font-family: 'Roboto', sans-serif;
+        font-weight: 700;
+        font-size: 32vw;
+        color: #f3f6e5;
+    }
+
+```
+Im HTML bauen wir einen Container, dem wir die Klasse brockmanngrid geben und zwei Kind-Elemente, die die beiden Worte platzieren:
+```html
+    <div class="brockmanngrid">
+        <div class="der">
+            der
+        </div>
+        <div class="film">
+            Film
+        </div>
+    </div>  
+```
+Probiere analog die informativen roten Texblöcke zu setzen und zu stylen! Mache drei Infoeinheiten und vergib drei Klassen `ort`, `datum`, `opening`. Die rote kleine Schrift definieren wir in `em`, um sie lesbar zu halten. Du kannst eine Klasse `.redfont` erstellen und sie den neuen Kind-Elementen zuweisen. 
+```css
+.redfont {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 300;
+            color: #de130f;
+            font-size: 1em;
+        }
+```
+Ein Element kann mehrere Klassen haben. Du trennst die Namen dann einfach mit einem Leerschlag.
+```html
+<div class="ort redfont">
+            Kunstgewerbemuseum Zürich <br/> Ausstellung
+</div>
+```
+Für die Alignierung innerhalb der Grid Zellen benutzt du das ausgezeichnete Cheat Sheet: 
+https://yoksel.github.io/grid-cheatsheet/#section-column-align
+Dort findest du die Properties, um Inhalt mittig oder am unteren Rand auszurichten. 
+
+### Fertige Lösung?
 
 

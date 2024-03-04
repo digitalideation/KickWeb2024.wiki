@@ -71,7 +71,7 @@ Repetition der Inhalte V1-morgen und V1-nachmittag (diejenigen, die wir nicht be
 ## Tag2
 * <a href="https://github.com/digitalideation/KickWeb2024/wiki/V2-morgen">Layout: Display Property, Document Flow, Box Model</a>
 * <a href="https://github.com/digitalideation/KickWeb2024/wiki/V2-flexbox">Layout: Flexbox</a>
-* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V2-nachmittag">Pfade, Adressierung, externe Ressourcen einbinden</a>
+
 
 Aufgabe auf 5.3.: <br/>
 * Repetition der Inhalte Tag2. Durcharbeiten von einer der Ressourcen zu Flexbox. 
@@ -79,6 +79,8 @@ Aufgabe auf 5.3.: <br/>
 
 
 ## Tag 3
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V3-morgen">Layout: Einführung Grid</a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V2-nachmittag">Pfade, Adressierung, externe Ressourcen einbinden</a>
 
 ## Tag 4
 
