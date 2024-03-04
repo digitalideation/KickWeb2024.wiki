@@ -82,6 +82,9 @@ Aufgabe auf 5.3.: <br/>
 * <a href="https://github.com/digitalideation/KickWeb2024/wiki/V3-morgen">Layout: Einführung Grid</a>
 * <a href="https://github.com/digitalideation/KickWeb2024/wiki/V2-nachmittag">Pfade, Adressierung, externe Ressourcen einbinden</a>
 
+Aufgabe auf 12.3.: <br/>
+* Repetition der Inhalte Tag 3. Aufbau Plakat 'der Film' mit Grid. Aufbau eigenes Plakat mit Flexbox und/oder Grid (so weit aufbauen, dass am 19.3. noch Layout Details angeschaut werden können).
+
 ## Tag 4
 
 ## Tag 5
