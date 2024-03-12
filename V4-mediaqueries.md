@@ -1,12 +1,30 @@
 # Responsiveness 
 Worum geht es? <br/>
+<img src="images/digital.png" alt="media queries" width="500"> 
 
 Das Konzept zu Responsive Web Design stammt von Ethan Marcotte.
+<br/><br/>
+<i>
+“We should embrace the fact that the web doesn’t have the same constraints (as the print medium), and design for this flexibility. But first, we must ‘accept the ebb and flow of things.’” 
+</i>
+<br/><br/>
 Er schrieb im Jahr 2010 einen Artikel auf Alistapart mit dem Titel «Responsive Web Design». https://alistapart.com/article/responsive-web-design <br/>
 Die Konzepte, die in diesem Artikel formuliert wurden – media queries und darauf basierend CSS Angaben für gewisse Gerätebreiten – sind heute noch gültig.<br/>
 Responsiveness wurde immer wichtiger, heute kommt oft der grösste Teil des Traffics von Besuchern mit mobilen Geräten. 2015 begann Google Websites zu degradieren, die nicht responsiv sind.<br/>
 
 ## Breakpoints und Fluidität des Layouts
+### Fluidität
+Flexible Units
+* Prozent (%)
+* Viewport Width / Height (vw / vh)
+
+Flex Properties
+* flex-wrap
+* flex-grow / -shrink / -basis
+
+Grid 
+* fr (für Fraction)
+
 ### Breakpoints
 «Breakpoints» sind Grenzen, an denen sich das Layout ändert. Meistens werden diese Grenzen
 in Abhängigkeit von der Device Breite definiert. Ihr seht in Mockups oft drei Devices; Desktop, Tablet hoch und Mobile. Die Breakpoints, die sich eingebürgert haben sind:
@@ -63,26 +81,40 @@ Beim Desktop First Approach treffen die Stiles ohne media query auf Desktop zu u
 | md       | unter 769px | `@media (max-width: 768px) {  }`|
 | sm       | unter 641px | `@media (max-width: 640px) {  }`|
 
-### Beispiele
+### Beispiel
 ```css
+/*-Mobile First default mobile--*/
+div.example {
+        border:1px solid red;
+}
+    
 /* If the screen size is 640px wide or more, use flexbox */
 @media screen and (min-width: 640px) { 
     div.example {
-        display: flex; }
+        display: flex; 
+        border:1px solid black;
+        }
     }
 ```
 
+Dasselbe Layout mit Desktop First:
 ```css
-/* Default h1 is 1.2rem, if the screen size is 1024px wide or more change fontsize to 2rem  */
-h1{
-    font-size:1.2rem;
+/*-Desktop First --*/
+div.example {
+        display: flex; 
+        border:1px solid black;
 }
-@media screen and (min-width: 1024px) { 
-    h1 {
-        font-size:2rem; 
+    
+/* If the screen size is smaller than 640px display:block */
+@media screen and (min-width: 640px) { 
+    div.example {
+        display: block; 
+        border:1px solid red;
         }
-}
+    }
 ```
+
+
 Media Queries können auch kombiniert werden:
 
 ```css
@@ -90,6 +122,8 @@ Media Queries können auch kombiniert werden:
   /* … */
 }
 ```
+Media Queries auf w3c: https://www.w3schools.com/css/css_rwd_mediaqueries.asp
+
 
 ### Examples Responsive Flexbox Layouts
 https://www.quackit.com/css/flexbox/tutorial/create_a_responsive_flexbox_layout.cfm
@@ -109,34 +143,11 @@ Browserstack bietet
 * Free Trial Account, https://browserstack.com
 * https://live.browserstack.com/
 
-### Ergänzung zum Input von Perla Responsive Images
+### Responsive Images
 * Beispiel picture tag: https://www.w3schools.com/TAgs/att_source_srcset.asp
 * https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images 
 * https://blog.bitsrc.io/why-you-should-use-picture-tag-instead-of-img-tag-b9841e86bf8b
 * https://html.com/attributes/img-srcset/
-
-## CSS Frameworks 
-Top Frameworks 2023: 
-https://hackr.io/blog/best-css-frameworks
-1. Tailwind https://tailwindcss.com/
-2. Bootstrap https://getbootstrap.com/
-3. Foundation https://get.foundation/
-
-
-
-## Aufgabe auf 21.3. 
-Aufbau von 2 (bis 3) Layoutseiten des eigenen Entwurfs mit Flexbox (noch ohne media queries). Integration Menü mit media queries (analog Tutorial oben)
-
-Gestaltung: Darauf achten, wie der Einstieg in die Site erfolgt. Wie werden die User:innen abgeholt und involviert, was weckt die Neugier?
-
-
-* https://www.criticaldanger.com/
-* https://12.berlinbiennale.de/de/
-* https://arka.video/
-* https://vigi.ph/
-* https://takeawalkonthewildside.rietveldacademie.nl/
-* https://studio-push.com/
-* https://kunstverein-leipzig.org/
 
 
 

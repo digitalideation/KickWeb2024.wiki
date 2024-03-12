@@ -86,6 +86,17 @@ Aufgabe auf 12.3.: <br/>
 * Repetition der Inhalte Tag 3. Aufbau Plakat 'der Film' mit Grid. Aufbau eigenes Plakat mit Flexbox und/oder Grid (so weit aufbauen, dass am 19.3. noch Layout Details angeschaut werden können).
 
 ## Tag 4
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V4-mediaqueries">Responsiveness: Media Queries</a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V4-transform">CSS Transformations</a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V4-github">Github, Deployment</a>
+
+Abgabe 19.3. 12:00: <br/>
+* Aufbau fluide Version in HTML und CSS 
+* Entwurf responsives Verhalten, statisch, 3 Varianten. Nachdenken über/Experimentieren am Umgang mit Viewport, Scrolling, Formaten 
+* Eigenes Github Repository erstellen (bei privaten mich einladen)
+* Prozess und Sprint 1 hochladen, Entwurf verlinken oder als PDF im Repo abgeben
+* Auf Illias den Link zu deinem Github Repo bis 19.3. 12:00 abgeben: https://elearning.hslu.ch/ilias/ilias.php?baseClass=ilrepositorygui&ref_id=6227915 
+(Abgabe ist zeitlich begrenzt)
 
 ## Tag 5
 
