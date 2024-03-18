@@ -35,8 +35,9 @@ Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Kon
 3. Qualität der Gestaltung und Experimentierfreudigkeit mit den technischen Mitteln (max. 10 Punkte). <br/>
 (Total max. 50 Punkte)
 
+Formale Kriterien
 * 80% Anwesenheit
-* Inhaltlicher Beitrag
+* Beitrag (Repetition oder kurzer Input zu HTML5)
 
 ***
 
