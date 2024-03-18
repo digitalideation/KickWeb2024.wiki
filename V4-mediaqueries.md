@@ -125,9 +125,6 @@ Media Queries können auch kombiniert werden:
 Media Queries auf w3c: https://www.w3schools.com/css/css_rwd_mediaqueries.asp
 
 
-### Examples Responsive Flexbox Layouts
-https://www.quackit.com/css/flexbox/tutorial/create_a_responsive_flexbox_layout.cfm
-
 ### Übung Menü bauen
 Arbeitet euch durch dieses Tutorial: <br/>
 https://code-boxx.com/simple-responsive-pure-css-hamburger-menu/
@@ -143,7 +140,8 @@ Browserstack bietet
 * Free Trial Account, https://browserstack.com
 * https://live.browserstack.com/
 
-### Responsive Images
+### Responsive Images 
+(Kein Kerninhalt des Moduls)
 * Beispiel picture tag: https://www.w3schools.com/TAgs/att_source_srcset.asp
 * https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images 
 * https://blog.bitsrc.io/why-you-should-use-picture-tag-instead-of-img-tag-b9841e86bf8b

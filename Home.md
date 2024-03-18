@@ -99,6 +99,13 @@ Abgabe 19.3. 12:00: <br/>
 (Abgabe ist zeitlich begrenzt)
 
 ## Tag 5
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V5-nachmittag">CSS Transitions und Animationen</a>
+
+Aufgabe auf 26.3.: <br/>
+* Repetition der Inhalte 
+* Eine Mikro-CSS-Animation für das eigene Projekt entwickeln (Typo, Bild, Aufbau von Layout Elementen) etc.
+
+
 
 ## Tag 6
 
