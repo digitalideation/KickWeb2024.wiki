@@ -109,6 +109,8 @@ Aufgabe auf 26.3.: <br/>
 
 
 ## Tag 6
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V6">Tagesprogramm</a>
+
 
 ## Tag 7
 
