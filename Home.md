@@ -117,7 +117,73 @@ Aufgabe auf 26.3.: <br/>
 ## Tag 8, Abschluss
 
 # Student Repos
+### Bättig Arwen Serena	
+* https://arwenbae99.github.io/kiweb/
+* https://github.com/arwenbae99/kiweb
 
+### Beeler Jennifer-Li	
+* https://busiii.github.io/KickWeb/    
+* https://github.com/Busiii/KickWeb
+
+### Borter Sebastian Elias	
+* https://github.com/SebastianBorter/KiWeb-Plakat_Sebastian  
+*  https://github.com/SebastianBorter/KiWeb-Plakat_Sebastian
+
+### De Bastiani Mike	
+* https://github.com/mike-debastiani/KickWeb2024   
+* https://mike-debastiani.github.io/KickWeb2024/CURRENT_MDB_PlakatProjekt/
+
+### Foti Dario	
+* https://dariofot.github.io/kickweb/   
+* https://github.com/DarioFot/kickweb
+
+### Giaimo Laura	
+* https://laura-giaimo.github.io/KickWeb2024
+* https://github.com/Laura-giaimo/KickWeb2024
+
+### Gort Angelika Putri	
+* https://skuyngel.github.io/KickWeb2024/plakat-grid-ver/plakat_entwurf_1.html
+* https://github.com/Skuyngel/KickWeb2024/tree/main
+
+### Hösli Remo Seiji	
+* https://remohoesli.github.io/KickWeb/Modulprojekt_Tag4/index.html
+* https://github.com/RemoHoesli/KickWeb
+
+### Oeschger Baramee Sydney May Ying
+*	https://blublex.github.io/KickWeb24/
+*  https://github.com/Blublex/KickWeb24
+
+### Pfister Annina Laura	
+* https://github.com/CelestialInsomniac/KickWeb2024
+* https://celestialinsomniac.github.io/KickWeb2024/tag4/Plakat/
+
+### Pollaci Caterina	
+* https://mothfaerie.github.io/KICKWEB2024/ 
+* https://github.com/mothfaerie/KICKWEB2024
+
+### Röösli Yannick	
+* https://ynkroo.github.io/kickweb/index.html    
+* https://github.com/ynkroo/kickweb
+
+### Schwegler Jan	
+* https://janschwegler.github.io/kiweb/radiohead/abgabe  
+* https://github.com/JanSchwegler/kiweb
+
+### Stojkaj Ardit	
+* https://github.com/mf-doodoo/KickWeb2024
+* https://mf-doodoo.github.io/KickWeb2024/testseite-v4.html
+
+### Studtmann Michelle Elaine	
+* https://github.com/MichelleElaine97/Kickweb
+
+### Tremml Chiara	
+* https://chiaar.github.io/KickWeb2024/      
+* https://github.com/Chiaar/KickWeb2024
+
+### Vögeli Stefan	
+* https://stefanvoegelisrf.github.io/kiweb/brockmann/musica-viva-1/
+* https://stefanvoegelisrf.github.io/kiweb/
+* https://github.com/stefanvoegelisrf/kiweb
 
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
