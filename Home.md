@@ -30,9 +30,9 @@ Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Kon
 
 
 ## Bewertung
-1. Qualität der Übungen und Sprint 1 (Kriterium zählt doppelt, max. 20 Punkte). Punktezahl basiert auf Fortschritts-/Prozesskontrolle.<br/>
-2. Bewertung der Schlussabgabe (Kriterium zählt doppelt, max. 20 Punkte). <br/>
-3. Qualität der Gestaltung und Experimentierfreudigkeit mit den technischen Mitteln (max. 10 Punkte). <br/>
+1. Bewertung von Sprint 1, technisch saubere Umsetzung, Präzision von gestalterischen Details, Responsivität (Kriterium zählt doppelt, max. 20 Punkte). <br/>
+2. Bewertung von Sprint 2, Fähigkeit zur Weiterentwicklung der Vorlage, Qualität von Typografie, Layout und Animationen, Responsivität (Kriterium zählt doppelt, max. 20 Punkte). <br/>
+3. Prozess: Qualität der Gestaltung und Experimentierfreudigkeit mit den technischen Mitteln (max. 10 Punkte). <br/>
 (Total max. 50 Punkte)
 
 Formale Kriterien
@@ -113,8 +113,11 @@ Aufgabe auf 26.3.: <br/>
 
 
 ## Tag 7
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V7-JS">Material zu JavaScript</a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V7-Besprechungsgruppen">Besprechungsgruppen</a>
 
 ## Tag 8, Abschluss
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V8">Schlusspräsentation</a>
 
 # Student Repos
 ### Bättig Arwen Serena	
