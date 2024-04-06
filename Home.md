@@ -184,7 +184,7 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/Chiaar/KickWeb2024
 
 ### Vögeli Stefan	
-* https://stefanvoegelisrf.github.io/kiweb/brockmann/musica-viva-1/
+* https://stefanvoegelisrf.github.io/kiweb/start-page
 * https://stefanvoegelisrf.github.io/kiweb/
 * https://github.com/stefanvoegelisrf/kiweb
 
