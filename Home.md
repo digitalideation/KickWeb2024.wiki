@@ -145,7 +145,7 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/Laura-giaimo/KickWeb2024
 
 ### Gort Angelika Putri	
-* https://skuyngel.github.io/KickWeb2024/plakat-grid-ver/plakat_entwurf_1.html
+* https://skuyngel.github.io/KickWeb2024/
 * https://github.com/Skuyngel/KickWeb2024/tree/main
 
 ### Hösli Remo Seiji	
