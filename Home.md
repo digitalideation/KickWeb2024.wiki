@@ -169,7 +169,7 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/ynkroo/kickweb
 
 ### Schwegler Jan	
-* https://janschwegler.github.io/kiweb/radiohead/abgabe  
+* https://janschwegler.github.io/kiweb/
 * https://github.com/JanSchwegler/kiweb
 
 ### Stojkaj Ardit	
