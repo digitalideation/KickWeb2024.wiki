@@ -117,7 +117,7 @@ Aufgabe auf 26.3.: <br/>
 * <a href="https://github.com/digitalideation/KickWeb2024/wiki/V7-Besprechungsgruppen">Besprechungsgruppen</a>
 
 ## Tag 8, Abschluss
-* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V8">Schlusspräsentation</a>
+* <a href="https://github.com/digitalideation/KickWeb2024/wiki/V8">Schlusspräsentation und Abgabe</a>
 
 # Student Repos
 ### Bättig Arwen Serena	
@@ -129,7 +129,7 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/Busiii/KickWeb
 
 ### Borter Sebastian Elias	
-* https://github.com/SebastianBorter/KiWeb-Plakat_Sebastian  
+* https://sebastianborter.github.io/KiWeb-Plakat_Sebastian/
 *  https://github.com/SebastianBorter/KiWeb-Plakat_Sebastian
 
 ### De Bastiani Mike	
@@ -176,7 +176,8 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/mf-doodoo/KickWeb2024
 * https://mf-doodoo.github.io/KickWeb2024/testseite-v4.html
 
-### Studtmann Michelle Elaine	
+### Studtmann Michelle Elaine
+* https://michelleelaine97.github.io/Kickweb/	
 * https://github.com/MichelleElaine97/Kickweb
 
 ### Tremml Chiara	
