@@ -134,7 +134,7 @@ Aufgabe auf 26.3.: <br/>
 
 ### De Bastiani Mike	
 * https://github.com/mike-debastiani/KickWeb2024   
-* https://mike-debastiani.github.io/KickWeb2024/CURRENT_MDB_PlakatProjekt/
+* https://mike-debastiani.github.io/KickWeb2024/index.html
 
 ### Foti Dario	
 * https://dariofot.github.io/kickweb/   
@@ -149,7 +149,7 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/Skuyngel/KickWeb2024/tree/main
 
 ### Hösli Remo Seiji	
-* https://remohoesli.github.io/KickWeb/Modulprojekt_Tag4/index.html
+* https://remohoesli.github.io/KickWeb/
 * https://github.com/RemoHoesli/KickWeb
 
 ### Oeschger Baramee Sydney May Ying
@@ -158,7 +158,7 @@ Aufgabe auf 26.3.: <br/>
 
 ### Pfister Annina Laura	
 * https://github.com/CelestialInsomniac/KickWeb2024
-* https://celestialinsomniac.github.io/KickWeb2024/tag4/Plakat/
+* https://celestialinsomniac.github.io/KickWeb2024/
 
 ### Pollaci Caterina	
 * https://mothfaerie.github.io/KICKWEB2024/ 
