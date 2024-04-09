@@ -174,7 +174,7 @@ Aufgabe auf 26.3.: <br/>
 
 ### Stojkaj Ardit	
 * https://github.com/mf-doodoo/KickWeb2024
-* https://mf-doodoo.github.io/KickWeb2024/testseite-v4.html
+* https://mf-doodoo.github.io/KickWeb2024/
 
 ### Studtmann Michelle Elaine	
 * https://github.com/MichelleElaine97/Kickweb
