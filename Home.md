@@ -145,7 +145,7 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/Laura-giaimo/KickWeb2024
 
 ### Gort Angelika Putri	
-* https://skuyngel.github.io/KickWeb2024/plakat-grid-ver/plakat_entwurf_1.html
+* https://skuyngel.github.io/KickWeb2024/
 * https://github.com/Skuyngel/KickWeb2024/tree/main
 
 ### Hösli Remo Seiji	
@@ -169,12 +169,12 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/ynkroo/kickweb
 
 ### Schwegler Jan	
-* https://janschwegler.github.io/kiweb/radiohead/abgabe  
+* https://janschwegler.github.io/kiweb/
 * https://github.com/JanSchwegler/kiweb
 
 ### Stojkaj Ardit	
 * https://github.com/mf-doodoo/KickWeb2024
-* https://mf-doodoo.github.io/KickWeb2024/testseite-v4.html
+* https://mf-doodoo.github.io/KickWeb2024/
 
 ### Studtmann Michelle Elaine
 * https://michelleelaine97.github.io/Kickweb/	
@@ -185,7 +185,7 @@ Aufgabe auf 26.3.: <br/>
 * https://github.com/Chiaar/KickWeb2024
 
 ### Vögeli Stefan	
-* https://stefanvoegelisrf.github.io/kiweb/brockmann/musica-viva-1/
+* https://stefanvoegelisrf.github.io/kiweb/start-page
 * https://stefanvoegelisrf.github.io/kiweb/
 * https://github.com/stefanvoegelisrf/kiweb
 
