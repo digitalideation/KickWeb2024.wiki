@@ -32,7 +32,7 @@ Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Kon
 ## Bewertung
 1. Bewertung von Sprint 1, technisch saubere Umsetzung, Präzision von gestalterischen Details, Responsivität (Kriterium zählt doppelt, max. 20 Punkte). <br/>
 2. Bewertung von Sprint 2, Fähigkeit zur konzeptionellen und gestalterischen Adaption und Weiterentwicklung der Vorlage, Qualität von Typografie, Layout und Animationen, Responsivität im Sinne einer tatsächlich auf die Devices angepassten Darstellung mit Integration von Breakpoints. Auf Eigenheiten des Mediums eingegangen. Der Code ist sauber und korrekt, der Code ist logisch strukturiert. (Kriterium zählt doppelt, max. 20 Punkte). <br/>
-3. Prozess: Qualität der Gestaltung und Experimentierfreudigkeit mit den technischen Mitteln (max. 10 Punkte). <br/>
+3. Prozess: Mit den gezeigten Techniken wurde experimentiert. Selbständiges Aneignen von neuen Konzepten. Eigenständigkeit (Neuheit der formalen Lösung. Engagement, Beiträge in der Klasse. (max. 10 Punkte). <br/>
 (Total max. 50 Punkte)
 
 Formale Kriterien
